@@ -12,7 +12,7 @@ pinned: false
 
 # Tugas 2: Data Product — Dashboard Analitik Interaktif
 
-Repositori tim **Reva Trisdianto (202310370311323), Nabila Aurellya Putri (202310370311303), & Imam Prayuda** untuk **Tugas 2** mata kuliah **Analisis Big Data** (S1 Teknik Informatika).
+Repositori tim **Reva Trisdianto (202310370311323), Nabila Aurellya Putri (202310370311303), & Imam Prayuda (202310370311114) untuk **Tugas 2** mata kuliah **Analisis Big Data** (S1 Teknik Informatika).
 
 ---
 
